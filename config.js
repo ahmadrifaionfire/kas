@@ -5,5 +5,6 @@
 // Kunci publishable memang aman dipasang di halaman publik; data tetap dilindungi:
 // hanya email di tabel pengguna_diizinkan yang bisa membaca & mengubah data.
 
-window.KAS_SUPABASE_URL = "";
-window.KAS_SUPABASE_KEY = "";
+window.KAS_SUPABASE_URL = "https://buteudazbkonchydjgaa.supabase.co";
+window.KAS_SUPABASE_KEY = "sb_publishable_lwNVxz-7Vp-2pQItlX9QEg_1G_2w7uG
+  ";
